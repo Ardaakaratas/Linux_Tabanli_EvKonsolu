@@ -1,38 +1,38 @@
-# Raspberry Pi Zero 2 W – Batocera Linux Emülasyon Konsolu
+# Raspberry Pi Zero 2 W – Batocera Linux Emulation Console
 
-Bu proje, ARM tabanlı bir tek kart bilgisayar olan **Raspberry Pi Zero 2 W** üzerine gömülü bir Linux dağıtımı (**Batocera Linux**) kurularak harici monitör üzerinden çalışan kompakt bir emülasyon konsolu oluşturulmasını kapsar. Çalışmada önyükleme (*boot*), HDMI görüntü/ses çıkışı, kablosuz ağ dosya yönetimi, kontrolcü eşleme ve düşük RAM (512 MB) altında performans optimizasyonu adımları uygulanmıştır.
+This project covers setting up an embedded Linux distribution (**Batocera Linux**) on an ARM-based single-board computer, the **Raspberry Pi Zero 2 W**, to build a compact emulation console running on an external monitor. The work includes boot configuration, HDMI video/audio output, wireless network file management, controller mapping, and performance optimization under low RAM (512 MB).
 
-## Kullanılan Donanım
+## Hardware Used
 - **Raspberry Pi Zero 2 W** (Quad-core ARM Cortex-A53, 512 MB RAM)
-- Yüksek hızlı microSD kart (işletim sistemi ve depolama)
-- Mini HDMI – HDMI adaptör/kablo ve harici monitör
-- 5V güç beslemesi (adaptör / USB powerbank)
-- USB / Bluetooth oyun kumandası ve klavye
+- High-speed microSD card (operating system and storage)
+- Mini HDMI to HDMI adapter/cable and external monitor
+- 5V power supply (adapter / USB powerbank)
+- USB / Bluetooth game controller and keyboard
 
-## Gerçekleştirilen Teknik İşlemler
+## Technical Steps Performed
 
-**1. İşletim Sistemi Kurulumu ve Önyükleme (Boot)**
-- Raspberry Pi Zero 2 W donanım mimarisine uygun Batocera Linux imajının microSD karta yazılması (*flashing*).
-- İlk önyükleme sırasında dosya sistemi bölümlerinin (*partition*) otomatik genişletilmesinin ve kararlı açılışın doğrulanması.
+**1. Operating System Installation and Boot**
+- Flashing the Batocera Linux image compatible with the Raspberry Pi Zero 2 W hardware architecture onto the microSD card.
+- Verifying automatic filesystem partition expansion and stable boot during initial startup.
 
-**2. Görüntü, Ses ve Güç Doğrulaması**
-- Mini HDMI çıkışı üzerinden harici monitöre görüntü aktarılması, çözünürlük/ölçekleme ve ses çıkışlarının yapılandırılması.
-- 5V besleme altında sistem yükteyken düşük gerilim (*undervoltage*) ve ısınma kararlılığının gözlemlenmesi.
+**2. Video, Audio, and Power Verification**
+- Outputting video to an external monitor via Mini HDMI, and configuring resolution, scaling, and audio output.
+- Monitoring undervoltage and thermal stability under load on a 5V power supply.
 
-**3. Ağ ve Sistem Dosyalarına Erişim**
-- Kablosuz ağ (Wi-Fi) bağlantısının yapılandırılması.
-- Yerel ağ üzerinden sistem dizinlerine erişim sağlanarak gerekli yapılandırma ve dosya aktarımlarının yapılması.
+**3. Network and System File Access**
+- Configuring the wireless network (Wi-Fi) connection.
+- Accessing system directories over the local network to edit configurations and transfer files.
 
-**4. Kontrolcü ve Emülatör Optimizasyonu**
-- Oyun kumandası ve klavye tuş eşlemelerinin (*input mapping*) yapılandırılması.
-- Raspberry Pi Zero 2 W'nin 512 MB RAM ve işlemci sınırlarına uygun emülatör çekirdeklerinin (*core*) seçilerek FPS ve tepki süresi testlerinin yürütülmesi.
+**4. Controller and Emulator Optimization**
+- Configuring input mapping for the game controller and keyboard.
+- Selecting emulator cores suited to the Raspberry Pi Zero 2 W's 512 MB RAM and CPU limits, and running FPS and responsiveness tests.
 
-## Kazanımlar
-- ARM tabanlı tek kart bilgisayarlarda gömülü Linux imaj kurulumu ve önyükleme yönetimi
-- Yerel ağ üzerinden Linux sistem dizini erişimi ve yapılandırma
-- Kısıtlı donanım kaynaklarında (512 MB RAM) performans ve güç kararlılığı analizi
+## Key Takeaways
+- Embedded Linux image installation and boot management on ARM-based single-board computers
+- Accessing and configuring Linux system directories over a local network
+- Performance and power stability analysis under constrained hardware resources (512 MB RAM)
 
-## Görseller / Demo
+## Demo
 
 https://github.com/user-attachments/assets/3bd7dbea-6a79-4520-ba28-096c212583da
 
